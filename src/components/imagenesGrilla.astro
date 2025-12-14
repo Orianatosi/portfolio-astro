@@ -1,10 +1,10 @@
 ---
-const { imagen, sitio, titulo } = Astro.props;
+const { imagen, sitio, titulo, alt = "" } = Astro.props;
 ---
 
 <article class="release">
   <a href={sitio} target="_blank">
-    {imagen && <img src={imagen.src ?? imagen} alt={titulo} />}
+    {imagen && <img src={imagen.src ?? imagen} alt={alt} />}
     <div class="release_info">
       <h2>{titulo}</h2>
     </div>
