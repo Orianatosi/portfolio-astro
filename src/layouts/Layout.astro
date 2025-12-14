@@ -14,6 +14,7 @@ const { pathname } = Astro.url;
 			href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap"
 			rel="stylesheet"
 		/>
+		<!-- Es recomendable tener un title diferente en cada página, por ejemplo <title>Performance - sáccea</title> para performance. Eso se puede hacer con Astro.props -->
 		<title>sáccea</title>
 	</head>
 
@@ -21,6 +22,7 @@ const { pathname } = Astro.url;
 		<div class="container">
 
 			<header>
+				<!-- Ésto podría ser un h1 en la página principal, y un p en las demás. Se puede hacer con pathname, como se usa más abajo -->
 				<h2>sáccea</h2>
 
 				<!-- boton hamburguesa -->
@@ -34,11 +36,7 @@ const { pathname } = Astro.url;
 						<li><a href="/releases" class={pathname === "/releases" ? "active" : ""}>releases</a></li>
 						<li><a href="#">works</a></li>
 						<li><a href="/bio" class={pathname === "/bio" ? "active" : ""}>bio</a></li>
-					</ul>
-				</nav>
-
-				<nav class="nav-desktop">
-					<ul>
+						<!-- No debería haber más de un nav. Contacto es un item más de la navegación principal, mostrarlo un poco más separado es una cuestión de diseño y se puede lograr via CSS -->
 						<li><a href="/contacto">contacto</a></li>
 					</ul>
 				</nav>
@@ -60,7 +58,7 @@ const { pathname } = Astro.url;
 
 					<nav>
 						<ul>
-							<li><a href="#">contacto</a></li>
+							<li><a href="/contacto" class={pathname === "/contacto" ? "active" : ""}>contacto</a></li>
 						</ul>
 					</nav>
 				</div>

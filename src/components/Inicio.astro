@@ -4,7 +4,9 @@ const imgSrc = imagen && typeof imagen === 'object' && imagen.src ? imagen.src :
 ---
 
 <div class="portada-container liquify">
-  <img src={imgSrc} alt="Portada" />
+  <!-- Es recomendable usar el componente Image de Astro -->
+  <!-- El alt no es muy descriptivo de la imagen -->
+  <img src={imgSrc} alt="" /> 
 </div>
 
 <style>
